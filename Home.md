@@ -18,7 +18,7 @@
 
        This app connects dogs owners with other dogs owners and has the profiles of their dogs. 
        The dog profiles would contain information such as temperament, likes, dislikes, breed, age, 
-       location, photos. With this information dog owners can decide with which dogs their dog would 
+       location, photos. With this information dog owners can decide with which dogs their dogs would 
        better socialize. 
 
        1.3 Overview
