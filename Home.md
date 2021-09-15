@@ -2,10 +2,24 @@
 **threadRepo - CSCI 150 Fall 2021 Project**
 
 **1. Introduction**
-
+---
        1.1 Purpose
 
+       Play-Pal is an android application which allows dog owners to set up play dates for their dogs. 
+       The purpose of this wiki is to have documentation about how the applicatio. For example, this 
+       wiki contains information pertaining our application development. Such as the requirements, 
+       analysis, design, and implementation.
+
        1.2 Scope
+
+       Play-Pal is an application that allows caring dog owners to set up play dates for their dogs. 
+       Owners who want to maintain or improve their dogs social behavior and health can use this app
+       to do so in a convenient way. 
+
+       This app connects dogs owners with other dogs owners and has the profiles of their dogs. 
+       The dog profiles would contain information such as temperament, likes, dislikes, breed, age, 
+       location, photos. With this information dog owners can decide with which dogs their dogs would 
+       better socialize. 
 
        1.3 Overview
 
