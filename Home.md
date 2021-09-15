@@ -13,8 +13,8 @@
        1.2 Scope
 
        Play-Pal is an application that allows caring and responsible dog owners to set up play dates 
-       for their dogs. Owners who want to maintain or improve their dogs social behavior and health can
-       use this app to do so in a convenient way. 
+       for their dogs. Owners who want to maintain or improve their dogs social behavior, health, and
+       happiness can use this app to do so in a convenient way. 
 
        This app connects dogs owners with other dogs owners and has the profiles of their dogs. 
        The dog profiles would contain information such as temperament, likes, dislikes, breed, age, 
