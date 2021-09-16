@@ -43,6 +43,12 @@
 
        3.2 Functional Requirements
 
+       * Sign Up/Login Screen
+* Find Playdate
+* Matches
+* Profile
+
+
        3.3 Non-Functional Requirements
 
 **4. Prioritization**
