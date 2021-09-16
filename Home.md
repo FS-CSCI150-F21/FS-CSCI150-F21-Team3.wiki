@@ -43,10 +43,12 @@
 
        3.2 Functional Requirements
 
-       * Sign Up/Login Screen
-* Find Playdate
-* Matches
-* Profile
+          1.  Sign Up/Login Screen
+              * This will be the first screen the user will see when they open the app. New users can sign up using a valid email and providing some personal information. Existing users can log in using their username and password.
+          2.  Find Playdate
+              * 
+          3.  Matches/Conversations
+          4.  Profile
 
 
        3.3 Non-Functional Requirements
