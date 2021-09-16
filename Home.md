@@ -5,8 +5,8 @@
 ---
        1.1 Purpose
 
-       Play-Pal is an android application which allows dog owners to set up play dates for their dogs. 
-       The purpose of this wiki is to have documentation about how the applicatio. For example, this 
+       Play-Pal is an application which allows dog owners to set up play dates for their dogs. 
+       The purpose of this wiki is to have documentation about how the application. For example, this 
        wiki contains information pertaining our application development. Such as the requirements, 
        analysis, design, and implementation.
 
