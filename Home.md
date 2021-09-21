@@ -2,6 +2,13 @@
 **threadRepo - CSCI 150 Fall 2021 Project**
 
 **1. Introduction**
+       1.1 Purpose
+       1.2 Scope
+       1.3 Overview
+
+---
+
+**1. Introduction**
 ---
        1.1 Purpose
 
@@ -60,5 +67,9 @@
 **4. Prioritization**
 ---
 
+
+
 **5. Diagrams**
 ---
+
+
