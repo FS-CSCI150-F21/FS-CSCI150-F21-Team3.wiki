@@ -33,36 +33,37 @@
 **2. Description**
 ---
 
-       2.1 Product Components
+### 2.1 Product Components
        
-               2.1.1 The Client
+2.1.1 The Client
+     
+2.1.2 The Server
        
-               2.1.2 The Server
-       
-               2.1.3 The Database
+2.1.3 The Database
 
-       2.2 Users
+### 2.2 Users
 
 **3. Requirements**
 ---
 
-       3.1 Functional Requirements
+### 3.1 Functional Requirements
 
-          1.  Sign Up/Login Screen - This will be the first screen the user will see when they open the app. New users can sign up using a valid email
-              and providing some personal information. Existing users can log in using their username and password.
-          2.  Find Playdate - This will be the main screen on the app. Users can like or skip profiles that pop up. If two profiles like each other, they
-              will match, and a direct message conversation will be created between them
-          3.  Matches/Conversations - This feature allows the users to message each other to set up a playdate for their dogs. Users can have multiple
-              conversations with different users they matched with. 
-          4.  Profile - The user will be able to provide information about their dog to be displayed to anyone that comes across their profile. The user
-              can provide information about their dog such as a bio, photos, breed, weight, sex, age, and temperament. This information must be added
-              when a profile is created and can be edited at any time. 
 
-       3.2 UI Requirements
+1.  Sign Up/Login Screen - This will be the first screen the user will see when they open the app. New users can sign up using a valid email
+    and providing some personal information. Existing users can log in using their username and password.
+2.  Find Playdate - This will be the main screen on the app. Users can like or skip profiles that pop up. If two profiles like each other, they
+    will match, and a direct message conversation will be created between them
+3.  Matches/Conversations - This feature allows the users to message each other to set up a playdate for their dogs. Users can have multiple
+    conversations with different users they matched with. 
+4.  Profile - The user will be able to provide information about their dog to be displayed to anyone that comes across their profile. The user
+    can provide information about their dog such as a bio, photos, breed, weight, sex, age, and temperament. This information must be added
+    when a profile is created and can be edited at any time. 
 
-          The login UI will need two text boxes for a username and password along with a button to sign in. This screen will also require a button to sign up. The user profiles will need to display different pictures and information listed under them. The will have a like and skip button for the user to press. The conversations will need to listed by name of recipient similar to modern messaging UI. Clicking on a conversation should open up the conversation showing the sent messages on the right and received messages on the left. This is also similar to modern messaging UI. 
+### 3.2 UI Requirements
 
-       3.3 Non-Functional Requirements
+The login UI will need two text boxes for a username and password along with a button to sign in. This screen will also require a button to sign up. The user profiles will need to display different pictures and information listed under them. The will have a like and skip button for the user to press. The conversations will need to listed by name of recipient similar to modern messaging UI. Clicking on a conversation should open up the conversation showing the sent messages on the right and received messages on the left. This is also similar to modern messaging UI. 
+
+### 3.3 Non-Functional Requirements
 
 **4. Prioritization**
 ---
