@@ -67,6 +67,9 @@ The login UI will need two text boxes for a username and password along with a b
 
 **4. Prioritization**
 ---
+1. Sign in page - Create the bottom to sign in using username/email and password and have the "sign-in" and "forgot password" bottom
+2. Home page - Profile selection. Choose which profile to swipe left and right. 
+3. Data base - Have the database setup to store information such as the username/email and password, when a person swipe left and right, profile information like their height, weight, breed, conversation, and more. 
 
 
 
