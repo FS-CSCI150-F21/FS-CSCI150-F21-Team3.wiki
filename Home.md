@@ -51,7 +51,7 @@ better socialize.
 
 1.  Sign Up/Login Screen - This will be the first screen the user will see when they open the app. New users can sign up using a valid email
     and providing some personal information. Existing users can log in using their username and password.
-2.  Find Playdate - This will be the main screen on the app. Users can like or skip profiles that pop up. If two profiles like each other, they
+2.  Main Menu/Find Playdate - This will be the main screen on the app. Users can like or skip profiles that pop up. If two profiles like each other, they
     will match, and a direct message conversation will be created between them
 3.  Matches/Conversations - This feature allows the users to message each other to set up a playdate for their dogs. Users can have multiple
     conversations with different users they matched with. 
