@@ -36,7 +36,9 @@ better socialize.
 ### 2.1 Product Components
        
 2.1.1 The Client
-     
+
+     The app is intended to be used by people who would like to exercise and/or socialize their dog. The two are very important in maintaining a healthy and happy dog. The user can set up a play date for their dog using the app. Another user on the other end will need to agree to the play date. 
+
 2.1.2 The Server
        
 2.1.3 The Database
