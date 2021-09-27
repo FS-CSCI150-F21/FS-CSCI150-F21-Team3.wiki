@@ -73,19 +73,19 @@ All dog owners are the target audience of this application. Any dog can benefit 
 > * _Description_ : When the application is opened, users will be prompted to either login or register via a form. New users can sign up using a valid email and will need to create a profile during registration. Existing users can log in using their username/email and password.
 > * _Dependency_ : N/A
 
-> **ID: FR2 -- Matchmaking page**
+> **ID: UIR2 -- Matchmaking page**
 > * _Description_ : Users will be presented with other local user profiles one at a time and can choose to either approve or skip them. 
 > * _Dependency_ : N/A
 
-> **ID: FR3 -- Messaging page**
+> **ID: UIR3 -- Messaging page**
 > * _Description_ : This page should have two capabilities. One, it will display all matched conversations for a user and if there are enough they should be able to scroll through them.  Second, once a conversation is selected it will be expanded to fit the page and display sent messages on the right and received messages on the left of the page. Users will also have the option to exit the current conversation and select another conversation to expand. 
 > * _Dependency_ : FR2
 
-> **ID: FR4 -- User Profile page**
+> **ID: UIR4 -- User Profile page**
 > * _Description_ : The user can edit their dog’s profile in order to display updated or different information. This page will display the user's profile data in a form with applicable text fields which can be edited to modify desired information. In addition, users can add or remove photos from the profile. 
 > * _Dependency_ : N/A 
 
-> **ID : FR5 -- Navigation Menu**
+> **ID : UIR5 -- Navigation Menu**
 > * _Description_ : The navigation menu will be presented as a header or footer to the entire application and should contain buttons or links to all the pages of the application. It should also indicate which page is currently in use. 
 > * _Dependency_ : N/A
 
