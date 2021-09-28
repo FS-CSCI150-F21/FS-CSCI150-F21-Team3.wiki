@@ -19,7 +19,7 @@ Playpal is designed to provide users with a convenient method of connecting and 
        
 **2.1.1 The Client**
 
-The client will look and function similarly to the popular dating app Tinder. There will be a login, registration, matchmaking(home), user profile, and messenger page. A navigation bar in the header or footer containing links to all the pages and that identifies the current page will also be implemented. Users will be able to login or register when they open the app. New users can sign up and have their profile data be stored in the applications database. Once logged in they will be redirected to the matchmaking page where they are shown a selection of local user profiles from which they can approve or skip. The user will be able to traverse between the matchmaking, user profile, and messenger pages of the app via the navigation bar. In the user profile page, users can edit their profile and in the messaging page users can engage with each other while also having a record of their matches and the conversations between them. 
+The client will look and function similarly to the popular dating app Tinder. There will be a login, registration, matchmaking(home), user profile, and messenger page. A navigation bar in the header or footer containing links to all the pages and that identifies the current page will also be implemented. Users will be able to login or register when they open the app. New users can sign up and have their profile data be stored in the applications database. Once logged in, the user will be redirected to the matchmaking page where they are shown a selection of local user profiles from which they can approve or skip. The user will be able to traverse between the matchmaking, user profile, and messenger pages of the app via the navigation bar. In the user profile page, users can edit their profile and in the messaging page users can engage with each other while also having a record of their matches and the conversations between them. 
 
 **2.1.2 Firebase Backend**
 
@@ -27,7 +27,7 @@ Firebase is a Backend-as-a-Service (BaaS) app development platform that provides
 
 ### 2.2 Users
 
-All dog owners are the target audience of this application. Any dog can benefit from having a playdate with another dog. They’ll be better socialized with each playdate and become familiar with and friendlier around new people and other dogs. 
+All dog owners are the target audience of this application. Any dog can benefit from having a playdate with another dog. The dogs be better socialized with each playdate and become familiar with and friendlier around new people and other dogs. 
 
 **3. Requirements**
 ---
@@ -39,7 +39,7 @@ All dog owners are the target audience of this application. Any dog can benefit 
 > * _Dependency_ : N/A
 
 > **ID : FR2 -- Realtime Database for Conversations**
-> * _Description_ : Another database will be used to store conversations held between users and their chat history. Distinguishable by unique chat ID’s.
+> * _Description_ : Another database will be used to store conversations held between users and their chat history. Distinguishable by unique chat IDs.
 > * _Dependency_ : N/A
 
 > **ID : FR3 --  User Authentication (Login)**
@@ -47,12 +47,12 @@ All dog owners are the target audience of this application. Any dog can benefit 
 > * _Dependency_ : FR1
 
 > **ID: FR4  -- User Registration**
-> * _Description_ : A new user can register via a form and create a profile for their dog by providing the following information : a descriptive bio, photos, weight, age,sex, breed, and temperament. One the registration is complete the user profile data is pushed to the database. 
+> * _Description_ : A new user can register via a form and create a profile for their dog by providing the following information : a descriptive bio, photos, weight, age, sex, breed, and temperament. Once the registration is complete the user profile data is pushed to the database. 
 > * _Dependency_ : FR1
 
 > **ID: FR5 -- Edit Profile** 
-> * _Description_ : Existing users can edit their dog’s profile in order to display updated information. The user can update things such as the bio, photos, weight, age, and temperament. Breed and sex can also be changed if the user would like to match for another dog the own. It is not recommended for users to edit these unless the situation described occurs. Changes are reflected in the database. 
-> * _Dependency_ : FR1
+> * _Description_ : Existing users can edit their dog’s profile in order to display updated information. The user can update things such as the bio, photos, weight, age, and temperament. Breed and sex can also be changed if the user would like to match for another dog. It is not recommended for users to edit these unless the situation described occurs. Changes are reflected in the database. 
+> * _Dependency_ : FR1, FR4
 
 > **ID: FR6 -- Profile Roulette (Matchmaking)** 
 > * _Description_ : Current users will be able to approve or skip profiles one at a time and then their choices will be recorded in the database. A method will check if the user of the approved profile has also approved the current user. If there is mutual approval the users are matched and a conversation is created between them.
