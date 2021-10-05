@@ -5,7 +5,7 @@
 ---
 ### 1.1 Purpose
 
-This documentation's purpose is to present a structured and concise overview of Playpal, an Android based mobile application that allows users(dog owners) to connect with each other. It will address the software requirements, components, features, implementation, and design of the application. This document is intended to aid both developers and users in better understanding Playpal. 
+This documentation's purpose is to present a structured and concise overview of Playpal, an Android based mobile application that allows users(dog owners) to connect with each other. It will address the software components, requirements, features, and implementation of the application. This document is intended to aid both developers and users in better understanding Playpal. 
 
 ### 1.2 Scope
 
