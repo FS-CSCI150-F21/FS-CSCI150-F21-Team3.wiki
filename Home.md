@@ -93,7 +93,6 @@ All dog owners are the target audience of this application. Any dog can benefit 
 
 > **ID : NFR1 -- Database Schemas** 
 > * _Description_  : Data to be stored in user and chat databases must follow an organized and consistent structure. 
-> * _Dependency_ : N/A
 
 **4. Prioritization**
 ---
