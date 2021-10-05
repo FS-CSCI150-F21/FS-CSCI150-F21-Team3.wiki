@@ -23,11 +23,11 @@ The client will look and function similarly to the popular dating app Tinder. Th
 
 **2.1.2 Firebase Backend**
 
-Firebase is a Backend-as-a-Service (BaaS) app development platform that provides a variety of hosted backend services. Essential to this project are the following capabilities of Firebase: realtime database, authentication, and cloud storage. An important note about Firebase’s realtime database feature is that due to it being a cloud-hosted NoSQL database, stored data about users is automatically synchronized in real time to all connected devices. We do not need a dedicated server since Firebase and it’s cloud functionality will serve that purpose for us. When a user selects or ignores a profile, edit’s their profile, or messages one of their matches, the database will be updated and this info will sync across all devices using the application.
+Firebase is a Backend-as-a-Service (BaaS) app development platform that provides a variety of hosted backend services. Essential to this project are the following capabilities of Firebase: realtime database, authentication, and cloud storage. An important note about Firebase’s realtime database feature is that due to it being a cloud-hosted NoSQL database, stored data about users is automatically synchronized in real time to all connected devices. We do not need a dedicated server since Firebase and it’s cloud functionality will serve that purpose for us. When a user selects or ignores a profile, edits their profile, or messages one of their matches, the database will be updated and this info will sync across all devices using the application.
 
 ### 2.2 Users
 
-All dog owners are the target audience of this application. Any dog can benefit from having a playdate with another dog. The dogs be better socialized with each playdate and become familiar with and friendlier around new people and other dogs. 
+All dog owners are the target audience of this application. Any dog can benefit from having a playdate with another dog. The dogs will be better socialized with each playdate and become familiar with and friendlier around new people and other dogs. 
 
 **3. Requirements**
 ---
@@ -40,27 +40,27 @@ All dog owners are the target audience of this application. Any dog can benefit 
 
 > **ID : FR2 -- Realtime Database for Conversations**
 > * _Description_ : Another database will be used to store conversations held between users and their chat history. Distinguishable by unique chat IDs.
-> * _Dependency_ : N/A
-
-> **ID : FR3 --  User Authentication (Login)**
-> * _Description_ : An existing user can login via their username and password, or via Gmail authentication. The login credentials are matched against the database to determine correctness and to separate user accounts. 
 > * _Dependency_ : FR1
 
-> **ID: FR4  -- User Registration**
+> **ID: FR3  -- User Registration**
 > * _Description_ : A new user can register via a form and create a profile for their dog by providing the following information : a descriptive bio, photos, weight, age, sex, breed, and temperament. Once the registration is complete the user profile data is pushed to the database. 
 > * _Dependency_ : FR1
 
+> **ID : FR4 --  User Authentication (Login)**
+> * _Description_ : An existing user can login via their username and password, or via Gmail authentication. The login credentials are matched against the database to determine correctness and to separate user accounts. 
+> * _Dependency_ : FR1, FR3
+
 > **ID: FR5 -- Edit Profile** 
 > * _Description_ : Existing users can edit their dog’s profile in order to display updated information. The user can update things such as the bio, photos, weight, age, and temperament. Breed and sex can also be changed if the user would like to match for another dog. It is not recommended for users to edit these unless the situation described occurs. Changes are reflected in the database. 
-> * _Dependency_ : FR1, FR4
+> * _Dependency_ : FR1, FR3
 
 > **ID: FR6 -- Profile Roulette (Matchmaking)** 
 > * _Description_ : Current users will be able to approve or skip profiles one at a time and then their choices will be recorded in the database. A method will check if the user of the approved profile has also approved the current user. If there is mutual approval the users are matched and a conversation is created between them.
-> * _Dependency_ :  FR1	
+> * _Dependency_ :  FR1, FR3, FR5	
 
 > **ID: FR7 -- In-App Messaging** 
 > * _Description_ : Matched users can message each other and have a record of the conversation. Users are free to message each other as they please or choose to end a conversation. Users can have multiple conversations with different users they’ve matched with.
-> * _Dependency_ : FR1, FR2
+> * _Dependency_ : FR1, FR2, FR6
 
 > **ID : FR8 -- Navigation Links**
 > * _Description_ : Users will be able to transition between matchmaking, user profile, and messaging pages of the app via a navigation bar. 
