@@ -63,9 +63,12 @@ All dog owners are the target audience of this application. Any dog can benefit 
 > * _Dependency_ : FR1, FR2, FR6
 
 > **ID : FR8 -- Navigation Links**
-> * _Description_ : Users will be able to transition between matchmaking, user profile, and messaging pages of the app via a navigation bar. 
+> * _Description_ : Users will be able to transition between matchmaking, user profile, settings, and messaging pages of the app via a navigation bar. 
 > * _Dependency_ : N/A
 
+> **ID : FR9 -- Settings**
+> * _Description_ : Users will be able see an Account and About Us page along with a notifications ON/OFF button and Log Out feature
+> * _Dependency_ : N/A
 
 ### 3.2 UI Requirements
 
