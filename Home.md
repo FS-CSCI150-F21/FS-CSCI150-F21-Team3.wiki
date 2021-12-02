@@ -90,8 +90,17 @@ All dog owners are the target audience of this application. Any dog can benefit 
 
 ### 3.3 Non-Functional Requirements
 
-> **ID : NFR1 -- Database Schemas** 
-> * _Description_  : Data to be stored in user and chat databases must follow an organized and consistent structure. 
+> **ID : NFR1 -- Android Studio** 
+> * _Description_  : The ideal use to develop the application. 
+
+> **ID : NFR2 -- Emulator** 
+> * _Description_  : Simulate and test the app being develop in the android studio.
+
+> **ID : NFR3 -- Java** 
+> * _Description_  : The primary programming language used to develop the application.
+
+> **ID : NFR4 -- XML** 
+> * _Description_  : The secondary programming language used to develop the application(UI). 
 
 **4. Prioritization**
 ---
