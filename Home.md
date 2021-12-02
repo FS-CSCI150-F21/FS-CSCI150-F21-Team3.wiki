@@ -94,13 +94,13 @@ All dog owners are the target audience of this application. Any dog can benefit 
 > * _Description_  : The ideal use to develop the application. 
 
 > **ID : NFR2 -- Emulator** 
-> * _Description_  : Simulate and test the app being develop in the android studio.
+> * _Description_ : Simulate and test the app being develop in the android studio.
 
 > **ID : NFR3 -- Java** 
-> * _Description_  : The primary programming language used to develop the application.
+> * _Description_ : The primary programming language used to develop the application.
 
 > **ID : NFR4 -- XML** 
-> * _Description_  : The secondary programming language used to develop the application(UI). 
+> * _Description_  : The mark-up language used to develop the UI for the application. 
 
 **4. Prioritization**
 ---
