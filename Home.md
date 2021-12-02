@@ -103,6 +103,7 @@ All dog owners are the target audience of this application. Any dog can benefit 
 ---
 # Wireframe
 ![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team3/blob/main/img/Wireflow.png)
+![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team3/blob/main/img/Use%20Case%20Diagram.png)
 ![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team3/blob/main/img/Class%20Diagram2.jpeg)
 ![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team3/blob/main/img/UML%20sequence%20diagram.jpeg)
 ![](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team3/blob/main/img/UML%20sequence%20diagram%20part2.jpeg)
