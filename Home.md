@@ -5,11 +5,11 @@
 ---
 ### 1.1 Purpose
 
-This documentation's purpose is to present a structured and concise overview of Playpal, an Android based mobile application that allows users(dog owners) to connect with each other. It will address the software components, requirements, features, and implementation of the application. This document is intended to aid both developers and users in better understanding Playpal. 
+This documentation's purpose is to present a structured and concise overview of Playpal, an Android-based mobile application that allows users(dog owners) to connect with each other. It will address the software components, requirements, features, and implementation of the application. This document is intended to aid both developers and users in better understanding Playpal. 
 
 ### 1.2 Scope
 
-Playpal is designed to provide users with a convenient method of connecting and communicating with each other in order to arrange playdates for their dogs. More specifically, it is intended to provide dogs with new experiences, and to maintain or improve their social behavior, health, and happiness. This is done by providing users with a local selection of dog profiles that they can approve or skip. Information included in each profile includes the respective dog’s temperament, likes, dislikes, breed, age, and photos. This profile “matchmaking” enables users to find and select dogs they consider to be most compatible with their own dog. If any two users happen to approve each other’s dogs, they are matched and are able to communicate with each other via in-app messaging. 
+Playpal is designed to provide users with a convenient method of connecting and communicating with each other in order to arrange playdates for their dogs. More specifically, it is intended to provide dogs with new experiences, and to maintain or improve their social behavior, health, and happiness. This is done by providing users with a local selection of dog profiles that they can approve or skip. The information included in each profile includes the respective dog’s temperament, likes, dislikes, breed, age, and photos. This profile “matchmaking” enables users to find and select dogs they consider to be most compatible with their own dog. If any two users happen to approve each other’s dogs, they are matched and are able to communicate with each other via in-app messaging. 
 
 
 **2. Description**
@@ -19,11 +19,11 @@ Playpal is designed to provide users with a convenient method of connecting and 
        
 **2.1.1 The Client**
 
-The client will look and function similarly to the popular dating app Tinder. There will be a login, registration, matchmaking(home), user profile, and messenger page. A navigation bar that contains 3 buttons, each of which will link to and identify another page in the application, will be located at the top of the screen. Users will be able to login or register when they open the app. New users can sign up and have their profile data be stored in the applications database. Once logged in, the user will be redirected to the matchmaking page where they are shown a selection of local user profiles from which they can approve or skip. The user will be able to traverse between the matchmaking, user profile, and messenger pages of the app via the navigation bar. In the user profile page, users can edit their profile and in the messaging page users can engage with each other while also having a record of their matches and the conversations between them. 
+The client will look and function similarly to the popular dating app Tinder. There will be a login, registration, matchmaking(home), user profile, and messenger page. A navigation bar that contains 3 buttons, each of which will link to and identify another page in the application, will be located at the top of the screen. Users will be able to log in or register when they open the app. New users can sign up and have their profile data stored in the application's database. Once logged in, the user will be redirected to the matchmaking page where they are shown a selection of local user profiles from which they can approve or skip. The user will be able to traverse between the matchmaking, user profile, and messenger pages of the app via the navigation bar. On the user profile page, users can edit their profile and on the messaging page, users can engage with each other while also having a record of their matches and the conversations between them. 
 
 **2.1.2 Firebase Backend**
 
-Firebase is a Backend-as-a-Service (BaaS) app development platform that provides a variety of hosted backend services. Essential to this project are the following capabilities of Firebase: realtime database, authentication, and cloud storage. An important note about Firebase’s realtime database feature is that due to it being a cloud-hosted NoSQL database, stored data about users is automatically synchronized in real time to all connected devices. We do not need a dedicated server since Firebase and it’s cloud functionality will serve that purpose for us. When a user selects or ignores a profile, edits their profile, or messages one of their matches, the database will be updated and this info will sync across all devices using the application.
+Firebase is a Backend-as-a-Service (BaaS) app development platform that provides a variety of hosted backend services. Essential to this project are the following capabilities of Firebase: Cloud Firestore, authentication, and cloud storage. An important note about Firebase’s Cloud Firestore feature is that due to it being a cloud-hosted NoSQL database, stored data about users is automatically synchronized in real-time to all connected devices. We do not need a dedicated server since Firebase and its cloud functionality will serve that purpose for us. When a user selects or ignores a profile, edits their profile, or messages one of their matches, the database will be updated and this info will sync across all devices using the application.
 
 ### 2.2 Users
 
@@ -35,19 +35,19 @@ All dog owners are the target audience of this application. Any dog can benefit 
 ### 3.1 Functional Requirements
 
 > **ID: FR1 -- Realtime Database for Profiles**
-> * _Description_ : The realtime database capability of Firebase will provide the ability to store user profile data and keep track of which users any particular user has approved and skipped. Each user will also have a unique ID. 
+> * _Description_ : The real-time database capability of Firebase will provide the ability to store user profile data and keep track of which users any particular user has approved and skipped. Each user will also have a unique ID. 
 > * _Dependency_ : N/A
 
 > **ID: FR2  -- User Registration**
-> * _Description_ : A new user can register via a form and create a profile for their dog by providing the following information : a descriptive bio, photos, weight, age, sex, breed, and temperament. Once the registration is complete the user profile data is pushed to the database. 
+> * _Description_ : A new user can register via a form and create a profile for their dog by providing the following information: a descriptive bio, photos, weight, age, sex, breed, and energy level. Once the registration is complete the user profile data is pushed to the database. 
 > * _Dependency_ : FR1
 
 > **ID : FR3 --  User Authentication (Login)**
-> * _Description_ : An existing user can login via their username and password, or via Gmail authentication. The login credentials are matched against the database to determine correctness and to separate user accounts. 
+> * _Description_ : An existing user can log in via their username and password, or via Gmail authentication. The login credentials are matched against the database to determine the correctness and to separate user accounts. 
 > * _Dependency_ : FR1, FR2
 
 > **ID: FR4 -- Edit Profile** 
-> * _Description_ : Existing users can edit their dog’s profile in order to display updated information. The user can update things such as the bio, photos, weight, age, and temperament. Breed and sex can also be changed if the user would like to match for another dog. It is not recommended for users to edit these unless the situation described occurs. Changes are reflected in the database. 
+> * _Description_ : Existing users can edit their dog’s profile in order to display updated information. The user can update things such as the bio, photos, weight, age, and temperament. Breed and sex can also be changed if the user would like to match another dog. It is not recommended for users to edit these unless the situation described occurs. Changes are reflected in the database. 
 > * _Dependency_ : FR1, FR2
 
 > **ID: FR5 -- Profile Roulette (Matchmaking)** 
@@ -63,13 +63,13 @@ All dog owners are the target audience of this application. Any dog can benefit 
 > * _Dependency_ : N/A
 
 > **ID : FR8 -- Settings**
-> * _Description_ : Users will be able see an Account and About Us page along with a notifications ON/OFF button and Log Out feature
+> * _Description_ : Users will be able to see an Account and About Us page along with notifications ON/OFF button and Log Out feature
 > * _Dependency_ : N/A
 
 ### 3.2 UI Requirements
 
 > **ID: UIR1 -- User Authentication/Registration page**
-> * _Description_ : When the application is opened, users will be prompted to either login or register via a form. New users can sign up using a valid email and will need to create a profile during registration. Existing users can log in using their username/email and password.
+> * _Description_ : When the application is opened, users will be prompted to either log in or register via a form. New users can sign up using a valid email and will need to create a profile during registration. Existing users can log in using their username/email and password.
 > * _Dependency_ : N/A
 
 > **ID: UIR2 -- User Profile page**
